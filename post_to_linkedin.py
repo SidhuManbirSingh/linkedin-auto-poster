@@ -108,7 +108,6 @@ def publish_post(token: str, author_urn: str, commentary: str) -> str:
             "thirdPartyDistributionChannels": [],
         },
         "lifecycleState": "PUBLISHED",
-        "isReshareDisabledByCreator": False,
     }
     body = json.dumps(payload).encode("utf-8")
     req = urllib.request.Request(
